@@ -1,0 +1,28 @@
+/* call classes with the .city */
+.city{
+    font-family:Arial,sans-serif;
+    font-size:14px;
+    color: #f7a5c4;
+} 
+#london {
+    background-color:rgb(171, 200, 255);
+    border: 1px solid #a8e4ff;
+    padding:10px;
+    margin:5px;
+}
+#paris {
+    background-color:rgb(162, 229, 255);
+    border: 1px solid #aefaf4;
+    padding:10px;
+    margin: 5px;
+}
+  
+#tokyo {
+    background-color:rgb(247, 255, 204);
+    border: 1px solid #a5d2f7;
+    padding:10px;
+    margin: 5px;
+}
+body{
+    background-color: #f8cadc;
+}
